@@ -1,0 +1,6 @@
+.vscode
+.venv
+.env
+__pycache__
+uv.lock
+complaints_output.json
