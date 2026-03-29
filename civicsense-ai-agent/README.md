@@ -8,6 +8,7 @@ A comprehensive AI agent for processing and verifying civic complaints using Nat
 - **Computer Vision**: Image scene detection, image-text matching (CLIP), authenticity checking
 - **Geo-tagging**: Location extraction and validation
 - **Verification Engine**: Confidence scoring and duplicate detection
+- **LLM Service**: Intelligent summarization, priority extraction, and multi-signal reasoning
 - **Batch Processing**: Handle multiple complaints efficiently
 - **Comprehensive Logging**: Track processing details
 
@@ -36,6 +37,15 @@ A comprehensive AI agent for processing and verifying civic complaints using Nat
    ```
 
 3. **Install dependencies**:
+
+   Using `uv` (recommended for faster installation):
+
+   ```bash
+   pip install uv
+   uv sync
+   ```
+
+   Or using pip directly:
 
    ```bash
    pip install -r requirements.txt
@@ -92,6 +102,7 @@ civicsense-ai-agent/
 ├── cv_pipeline.py           # Image processing module
 ├── geo_engine.py            # Location extraction
 ├── verification_engine.py   # Confidence scoring
+├── llm_service.py           # LLM/Groq integration
 ├── main.py                  # Main orchestrator
 ├── requirements.txt         # Dependencies
 ├── .env                     # Environment variables (template)
@@ -164,6 +175,22 @@ confidence = verification.calculate_confidence(nlp_result, cv_result, geo_result
 is_verified = verification.is_verified(confidence)
 ```
 
+### 5. LLM Service (`llm_service.py`)
+
+Groq-powered LLM service that provides advanced reasoning and prioritization:
+
+- **Summarization**: Extracts key phrases, identifies issue type and urgency
+- **Priority Scoring**: Assesses the severity and computes a priority score
+- **Context Generation**: Provides explanation and recommends next steps
+
+```python
+from llm_service import GroqLLMService
+
+llm = GroqLLMService()
+summary = llm.summarize_complaint("Severe water flooding near Delhi Gate")
+# Returns: summary, issue_type, urgency, key_phrases, estimated_severity
+```
+
 ## 📊 Output Format
 
 Each processed complaint returns:
@@ -216,6 +243,15 @@ Set processing device in `.env` or code:
 ```python
 agent = CivicSenseAIAgent(device="cuda")  # For GPU
 agent = CivicSenseAIAgent(device="cpu")   # For CPU
+```
+
+### API Keys Configuration
+
+Ensure these are set in your `.env` file:
+
+```env
+GROQ_API_KEY=your_groq_api_key_here
+GOOGLE_MAPS_API_KEY=your_google_maps_key_here
 ```
 
 ### Verification Thresholds
@@ -365,6 +401,12 @@ agent = CivicSenseAIAgent(device="cpu")  # Switch to CPU
 - `detect_duplicate(complaint, processed_complaints)` - Detect duplicates
 - `set_source_credibility(source, score)` - Update source credibility
 - `set_weights(new_weights)` - Update verification weights
+
+### GroqLLMService
+
+- `summarize_complaint(complaint_text, source)` - Summarize complaint and extract metadata
+- `extract_priority_score(summary, nlp_score, geo_verified)` - Generate priority score
+- `generate_verification_context(...)` - Generate reasoning and context
 
 ## 📄 License
 

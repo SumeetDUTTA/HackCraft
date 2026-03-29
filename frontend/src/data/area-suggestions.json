@@ -1,0 +1,496 @@
+{
+    "states": [
+        {
+            "state": "Andhra Pradesh",
+            "districts": {
+                "Anantapur": [
+                    "Anantapur City",
+                    "Hindupur",
+                    "Guntakal",
+                    "Dharmavaram",
+                    "Tadipatri"
+                ],
+                "Chittoor": [
+                    "Chittoor City",
+                    "Tirupati",
+                    "Madanapalle",
+                    "Punganur",
+                    "Palamaner"
+                ],
+                "East Godavari": [
+                    "Kakinada",
+                    "Rajahmundry",
+                    "Amalapuram",
+                    "Mandapeta",
+                    "Samalkot"
+                ],
+                "Guntur": [
+                    "Guntur City",
+                    "Tenali",
+                    "Narasaraopet",
+                    "Chilakaluripet",
+                    "Bapatla"
+                ],
+                "Krishna": [
+                    "Vijayawada",
+                    "Machilipatnam",
+                    "Gudivada",
+                    "Nuzvid",
+                    "Jaggayyapeta"
+                ],
+                "Visakhapatnam": [
+                    "Visakhapatnam City",
+                    "Gajuwaka",
+                    "Anakapalle",
+                    "Bheemunipatnam"
+                ]
+            }
+        },
+        {
+            "state": "Bihar",
+            "districts": {
+                "Patna": [
+                    "Patna City",
+                    "Danapur",
+                    "Phulwari Sharif",
+                    "Masaurhi",
+                    "Barh"
+                ],
+                "Gaya": [
+                    "Gaya City",
+                    "Bodh Gaya",
+                    "Sherghati",
+                    "Tekari"
+                ],
+                "Muzaffarpur": [
+                    "Muzaffarpur City",
+                    "Motipur",
+                    "Kanti",
+                    "Sahebganj"
+                ],
+                "Bhagalpur": [
+                    "Bhagalpur City",
+                    "Naugachhia",
+                    "Sultanganj",
+                    "Colgong"
+                ]
+            }
+        },
+        {
+            "state": "Delhi (NCT)",
+            "districts": {
+                "East Delhi": [
+                    "Laxmi Nagar",
+                    "Shahdara",
+                    "Preet Vihar",
+                    "Mayur Vihar",
+                    "Anand Vihar",
+                    "Vivek Vihar",
+                    "Patparganj",
+                    "Krishna Nagar",
+                    "Gandhi Nagar"
+                ],
+                "South Delhi": [
+                    "Saket",
+                    "Hauz Khas",
+                    "Malviya Nagar",
+                    "Greater Kailash",
+                    "RK Puram",
+                    "Mehrauli",
+                    "Chhatarpur",
+                    "Vasant Kunj",
+                    "Lajpat Nagar"
+                ],
+                "Central Delhi": [
+                    "Connaught Place",
+                    "Karol Bagh",
+                    "Paharganj",
+                    "Rajender Nagar",
+                    "Daryaganj",
+                    "Chandni Chowk",
+                    "Pahari Dhiraj"
+                ],
+                "North Delhi": [
+                    "Rohini",
+                    "Pitampura",
+                    "Model Town",
+                    "Ashok Vihar",
+                    "Azadpur",
+                    "Narela",
+                    "Burari"
+                ],
+                "West Delhi": [
+                    "Janakpuri",
+                    "Vikaspuri",
+                    "Dwarka",
+                    "Tilak Nagar",
+                    "Rajouri Garden",
+                    "Punjabi Bagh",
+                    "Paschim Vihar"
+                ],
+                "Shahdara": [
+                    "Dilshad Garden",
+                    "Mansarovar Park",
+                    "Jhilmil Colony",
+                    "GTB Enclave",
+                    "Seemapuri",
+                    "Naveen Shahdara"
+                ]
+            }
+        },
+        {
+            "state": "Gujarat",
+            "districts": {
+                "Ahmedabad": [
+                    "Maninagar",
+                    "Satellite",
+                    "Navrangpura",
+                    "Vastrapur",
+                    "Bapunagar",
+                    "Naroda"
+                ],
+                "Surat": [
+                    "Varachha",
+                    "Adajan",
+                    "Katargam",
+                    "Vesu",
+                    "Rander",
+                    "Udhna"
+                ],
+                "Vadodara": [
+                    "Alkapuri",
+                    "Sayajigunj",
+                    "Gotri",
+                    "Manjalpur",
+                    "Akota"
+                ],
+                "Rajkot": [
+                    "Kalavad Road",
+                    "Yagnik Road",
+                    "Bhakti Nagar",
+                    "Rail Nagar"
+                ]
+            }
+        },
+        {
+            "state": "Karnataka",
+            "districts": {
+                "Bangalore Urban": [
+                    "Koramangala",
+                    "Indiranagar",
+                    "Jayanagar",
+                    "Whitefield",
+                    "Electronic City",
+                    "HSR Layout",
+                    "Malleshwaram"
+                ],
+                "Mysore": [
+                    "Gokulam",
+                    "Jayalakshmipuram",
+                    "Vidyaranyapuram",
+                    "Kuilapalayam"
+                ],
+                "Belgaum": [
+                    "Tilakwadi",
+                    "Shahapur",
+                    "Belgaum City",
+                    "Chikodi"
+                ]
+            }
+        },
+        {
+            "state": "Maharashtra",
+            "districts": {
+                "Mumbai City": [
+                    "Colaba",
+                    "Dadar",
+                    "Worli",
+                    "Parel",
+                    "Byculla",
+                    "Sion"
+                ],
+                "Mumbai Suburban": [
+                    "Andheri",
+                    "Bandra",
+                    "Borivali",
+                    "Ghatkopar",
+                    "Kurla",
+                    "Malad",
+                    "Powai",
+                    "Juhu"
+                ],
+                "Pune": [
+                    "Kothrud",
+                    "Hadapsar",
+                    "Baner",
+                    "Viman Nagar",
+                    "Kalyani Nagar",
+                    "Pimpri",
+                    "Chinchwad"
+                ],
+                "Nagpur": [
+                    "Dharampeth",
+                    "Sitabuldi",
+                    "Sadar",
+                    "Wardhaman Nagar",
+                    "Indora"
+                ],
+                "Thane": [
+                    "Thane West",
+                    "Kalyan",
+                    "Dombivli",
+                    "Mira Road",
+                    "Bhayandar",
+                    "Navi Mumbai"
+                ]
+            }
+        },
+        {
+            "state": "Rajasthan",
+            "districts": {
+                "Jaipur": [
+                    "Malviya Nagar",
+                    "Vaishali Nagar",
+                    "Mansarovar",
+                    "C-Scheme",
+                    "Bani Park",
+                    "Jhotwara"
+                ],
+                "Jodhpur": [
+                    "Sardarpura",
+                    "Shastri Nagar",
+                    "Ratanada",
+                    "Kamla Nehru Nagar"
+                ],
+                "Udaipur": [
+                    "Fatehpura",
+                    "Hiran Magri",
+                    "Panchwati",
+                    "Surajpole"
+                ]
+            }
+        },
+        {
+            "state": "Tamil Nadu",
+            "districts": {
+                "Chennai": [
+                    "Adyar",
+                    "Anna Nagar",
+                    "T-Nagar",
+                    "Mylapore",
+                    "Velachery",
+                    "Guindy",
+                    "Tambaram"
+                ],
+                "Coimbatore": [
+                    "RS Puram",
+                    "Gandhipuram",
+                    "Peelamedu",
+                    "Saibaba Colony"
+                ],
+                "Madurai": [
+                    "Anna Nagar",
+                    "KK Nagar",
+                    "Tallakulam",
+                    "Simmakkal"
+                ]
+            }
+        },
+        {
+            "state": "Uttar Pradesh",
+            "districts": {
+                "Lucknow": [
+                    "Hazratganj",
+                    "Gomti Nagar",
+                    "Aliganj",
+                    "Indira Nagar",
+                    "Charbagh",
+                    "Aminabad"
+                ],
+                "Kanpur": [
+                    "Civil Lines",
+                    "Swaroop Nagar",
+                    "Kidwai Nagar",
+                    "Kalyanpur"
+                ],
+                "Varanasi": [
+                    "Lanka",
+                    "Godowlia",
+                    "Sigra",
+                    "Sarnath",
+                    "Cantonment"
+                ],
+                "Agra": [
+                    "Sanjay Place",
+                    "Tajganj",
+                    "Dayalbagh",
+                    "Kamla Nagar"
+                ],
+                "Gautam Buddha Nagar": [
+                    "Noida Sector 18",
+                    "Noida Sector 62",
+                    "Greater Noida",
+                    "Dadri"
+                ]
+            }
+        },
+        {
+            "state": "West Bengal",
+            "districts": {
+                "Kolkata": [
+                    "Park Street",
+                    "Salt Lake",
+                    "Ballygunge",
+                    "Behala",
+                    "New Town",
+                    "Tollygunge",
+                    "Dum Dum"
+                ],
+                "North 24 Parganas": [
+                    "Bidhannagar",
+                    "Barasat",
+                    "Barrackpore",
+                    "Habra"
+                ],
+                "Howrah": [
+                    "Howrah Maidan",
+                    "Shibpur",
+                    "Salkia",
+                    "Liluah"
+                ]
+            }
+        },
+        {
+            "state": "Dhaka",
+            "districts": {
+                "Narayanganj": [
+                    "Narayanganj City",
+                    "Siddhirganj",
+                    "Fatullah",
+                    "Bandar",
+                    "Rupganj",
+                    "Sonargaon"
+                ],
+                "Gazipur": [
+                    "Gazipur City",
+                    "Tongi",
+                    "Kaliakair",
+                    "Sreepur",
+                    "Kapasia"
+                ],
+                "Manikganj": [
+                    "Manikganj Town",
+                    "Singair",
+                    "Saturia",
+                    "Ghior"
+                ],
+                "Munshiganj": [
+                    "Munshiganj Town",
+                    "Srinagar",
+                    "Lohajang",
+                    "Tongibari"
+                ]
+            }
+        },
+        {
+            "state": "Assam",
+            "districts": { "Guwahati": ["Guwahati City", "Dispur"], "Dibrugarh": ["Dibrugarh Town"], "Silchar": ["Silchar City"] }
+        },
+        {
+            "state": "Kerala",
+            "districts": { "Kochi": ["Kochi City", "Ernakulam"], "Trivandrum": ["Trivandrum City"], "Kozhikode": ["Kozhikode Town"] }
+        },
+        {
+            "state": "Punjab",
+            "districts": { "Amritsar": ["Amritsar City"], "Ludhiana": ["Ludhiana City"], "Jalandhar": ["Jalandhar City"] }
+        },
+        {
+            "state": "Telangana",
+            "districts": { "Hyderabad": ["Hyderabad City", "Secunderabad"], "Warangal": ["Warangal Town"], "Nizamabad": ["Nizamabad City"] }
+        },
+        {
+            "state": "Odisha",
+            "districts": { "Bhubaneswar": ["Bhubaneswar City"], "Cuttack": ["Cuttack City"], "Rourkela": ["Rourkela City"] }
+        },
+        {
+            "state": "Madhya Pradesh",
+            "districts": { "Bhopal": ["Bhopal City"], "Indore": ["Indore City"], "Gwalior": ["Gwalior City"] }
+        },
+        {
+            "state": "Haryana",
+            "districts": { "Gurgaon": ["Gurgaon City"], "Faridabad": ["Faridabad City"], "Panipat": ["Panipat City"] }
+        },
+        {
+            "state": "Goa",
+            "districts": { "North Goa": ["Panaji Town"], "South Goa": ["Madgaon City"] }
+        },
+        {
+            "state": "Himachal Pradesh",
+            "districts": { "Shimla": ["Shimla City"], "Manali": ["Manali Town"], "Dharamshala": ["Dharamshala City"] }
+        },
+        {
+            "state": "Jammu and Kashmir",
+            "districts": { "Srinagar": ["Srinagar City", "Dal Lake Area"], "Jammu": ["Jammu Tawi City"] }
+        },
+        {
+            "state": "Jharkhand",
+            "districts": { "Ranchi": ["Ranchi City"], "Jamshedpur": ["Tatanagar City"], "Dhanbad": ["Dhanbad Town"] }
+        },
+        {
+            "state": "Chhattisgarh",
+            "districts": { "Raipur": ["Raipur City"], "Bilaspur": ["Bilaspur City"], "Bhilai": ["Bhilai Town"] }
+        },
+        {
+            "state": "Uttarakhand",
+            "districts": { "Dehradun": ["Dehradun City"], "Haridwar": ["Haridwar Town"], "Rishikesh": ["Rishikesh City"] }
+        },
+        {
+            "state": "Manipur",
+            "districts": { "Imphal West": ["Imphal West City"], "Imphal East": ["Imphal East City"], "Thoubal": ["Thoubal Town"] }
+        },
+        {
+            "state": "Meghalaya",
+            "districts": { "East Khasi Hills": ["Shillong City"], "West Garo Hills": ["Tura Town"] }
+        },
+        {
+            "state": "Mizoram",
+            "districts": { "Aizawl": ["Aizawl City"], "Lunglei": ["Lunglei Town"] }
+        },
+        {
+            "state": "Nagaland",
+            "districts": { "Kohima": ["Kohima City"], "Dimapur": ["Dimapur Town"] }
+        },
+        {
+            "state": "Sikkim",
+            "districts": { "East Sikkim": ["Gangtok City"], "West Sikkim": ["Geyzing Town"] }
+        },
+        {
+            "state": "Tripura",
+            "districts": { "West Tripura": ["Agartala City"], "South Tripura": ["Udaipur Town"] }
+        },
+        {
+            "state": "Arunachal Pradesh",
+            "districts": { "Papum Pare": ["Itanagar City"], "Tawang": ["Tawang Town"] }
+        },
+        {
+            "state": "Chandigarh (UT)",
+            "districts": { "Chandigarh district": ["Chandigarh City"] }
+        },
+        {
+            "state": "Puducherry (UT)",
+            "districts": { "Puducherry district": ["Puducherry Town"], "Karaikal": ["Karaikal Town"] }
+        },
+        {
+            "state": "Dadra & Nagar Haveli (UT)",
+            "districts": { "Dadra": ["Silvassa City"] }
+        },
+        {
+            "state": "Daman & Diu (UT)",
+            "districts": { "Daman": ["Daman Town"], "Diu": ["Diu Town"] }
+        },
+        {
+            "state": "Lakshadweep (UT)",
+            "districts": { "Lakshadweep district": ["Kavaratti City"] }
+        }
+    ]
+}

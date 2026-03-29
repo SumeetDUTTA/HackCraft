@@ -4,3 +4,13 @@
 __pycache__
 uv.lock
 complaints_output.json
+node_modules/
+.next/
+dist/
+.env
+.DS_Store
+*.log
+build/
+out/
+.vercel
+/tmp

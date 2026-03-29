@@ -1,3 +1,4 @@
+import base64
 import cv2
 import torch
 import clip
@@ -66,6 +67,11 @@ class CVPipeline:
     def _download_image(self, url):
         """Download image from URL."""
         try:
+            if isinstance(url, str) and url.startswith("data:image/"):
+                _, encoded = url.split(",", 1)
+                image_bytes = base64.b64decode(encoded)
+                return Image.open(BytesIO(image_bytes)).convert("RGB")
+
             response = requests.get(url, timeout=10)
             response.raise_for_status()
             return Image.open(BytesIO(response.content)).convert("RGB")

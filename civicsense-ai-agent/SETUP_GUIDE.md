@@ -114,7 +114,7 @@ DEVICE=cuda
 
 # Add your API keys here (optional for basic testing)
 GOOGLE_MAPS_API_KEY=your_key_here
-OPENAI_API_KEY=your_key_here
+GROQ_API_KEY=your_key_here
 ```
 
 ---
@@ -313,6 +313,7 @@ e:\HackCraft\civicsense-ai-agent\
 ├── cv_pipeline.py                # Computer Vision module
 ├── geo_engine.py                 # Location extraction
 ├── verification_engine.py        # Verification logic
+├── llm_service.py                # LLM/Groq integration
 ├── main.py                       # Main agent
 ├── test_installation.py          # Test script
 ├── requirements.txt              # Dependencies

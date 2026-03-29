@@ -1,0 +1,82 @@
+[
+  {
+    "_id": "gbn-001",
+    "translatedText": "Low water pressure reported in Sector 18 Noida for the past 3 days. Resident welfare association has filed multiple requests.",
+    "sentiment": "negative",
+    "topic": "water",
+    "region": "Gautam Buddha Nagar",
+    "location": "Noida Sector 18",
+    "createdAt": "2026-03-21T08:30:00Z",
+    "rawPostId": { "name": "Aman Verma", "source": "web" }
+  },
+  {
+    "_id": "gbn-002",
+    "translatedText": "Frequent power outages in Greater Noida near Pari Chowk. Electricity board needs to check the main transformer.",
+    "sentiment": "negative",
+    "topic": "electricity",
+    "region": "Gautam Buddha Nagar",
+    "location": "Greater Noida",
+    "createdAt": "2026-03-21T09:15:00Z",
+    "rawPostId": { "name": "Priya Singh", "source": "twitter" }
+  },
+  {
+    "_id": "gbn-003",
+    "translatedText": "Heavy traffic congestion at Sector 62 intersection during peak hours. Traffic lights synchronisation is needed.",
+    "sentiment": "negative",
+    "topic": "traffic",
+    "region": "Gautam Buddha Nagar",
+    "location": "Noida Sector 62",
+    "createdAt": "2026-03-21T10:00:00Z",
+    "rawPostId": { "name": "Rohan Gupta", "source": "facebook" }
+  },
+  {
+    "_id": "gbn-004",
+    "translatedText": "Garbage collection truck hasn't visited Dadri main market for a week. Foul smell is becoming unbearable.",
+    "sentiment": "negative",
+    "topic": "other",
+    "region": "Gautam Buddha Nagar",
+    "location": "Dadri",
+    "createdAt": "2026-03-21T11:20:00Z",
+    "rawPostId": { "name": "Suresh Kumar", "source": "web" }
+  },
+  {
+    "_id": "gbn-005",
+    "translatedText": "Street lights are not working on the Greater Noida West link road. Safety concern for late-night commuters.",
+    "sentiment": "negative",
+    "topic": "infrastructure",
+    "region": "Gautam Buddha Nagar",
+    "location": "Greater Noida",
+    "createdAt": "2026-03-21T12:45:00Z",
+    "rawPostId": { "name": "Vikram Adittya", "source": "twitter" }
+  },
+  {
+    "_id": "gbn-006",
+    "translatedText": "Sewerage overflow near Sector 18 market area. Needs immediate cleaning to prevent health hazards.",
+    "sentiment": "negative",
+    "topic": "water",
+    "region": "Gautam Buddha Nagar",
+    "location": "Noida Sector 18",
+    "createdAt": "2026-03-20T16:30:00Z",
+    "rawPostId": { "name": "Meera Das", "source": "web" }
+  },
+  {
+    "_id": "gbn-007",
+    "translatedText": "New community park in Sector 62 is well maintained. Thank you Noida Authority.",
+    "sentiment": "positive",
+    "topic": "other",
+    "region": "Gautam Buddha Nagar",
+    "location": "Noida Sector 62",
+    "createdAt": "2026-03-20T14:10:00Z",
+    "rawPostId": { "name": "Anjali Sharma", "source": "twitter" }
+  },
+  {
+    "_id": "gbn-008",
+    "translatedText": "Road repairs completed near Dadri railway station. Smooth commute now.",
+    "sentiment": "positive",
+    "topic": "infrastructure",
+    "region": "Gautam Buddha Nagar",
+    "location": "Dadri",
+    "createdAt": "2026-03-20T10:55:00Z",
+    "rawPostId": { "name": "Rajesh Pal", "source": "web" }
+  }
+]
